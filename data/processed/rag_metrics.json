@@ -1,0 +1,20 @@
+{
+  "min_score": 0.2,
+  "hits": {
+    "semantic (section)": {
+      "hit@1": 10,
+      "hit@3": 11
+    },
+    "semantic (fixed 200)": {
+      "hit@1": 10,
+      "hit@3": 11
+    },
+    "keyword (section)": {
+      "hit@1": 5,
+      "hit@3": 6
+    }
+  },
+  "correct_policy": 10,
+  "out_of_scope_refused": 3,
+  "wrong_refusals": 0
+}

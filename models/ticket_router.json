@@ -1,0 +1,5 @@
+{
+  "chosen": "mlp",
+  "macro_f1_tfidf": 0.9443,
+  "macro_f1_mlp": 0.9778
+}

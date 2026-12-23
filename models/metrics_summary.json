@@ -1,0 +1,45 @@
+{
+  "champion": "XGBoost (RandomizedSearchCV)",
+  "champion_type": "XGBClassifier",
+  "champion_params": "n_estimators=108, max_depth=2, learning_rate=0.0414, subsample=0.6795, colsample_bytree=0.6481, min_child_weight=7, reg_lambda=3.9751",
+  "tuning_metric": "average_precision",
+  "champion_cv_score": 0.4073,
+  "champion_test_roc_auc": 0.7977,
+  "risk_threshold": 0.2,
+  "precision": 0.3824,
+  "recall": 0.4588,
+  "f1": 0.4171,
+  "tp": 39,
+  "fp": 63,
+  "fn": 46,
+  "test_positives": 85,
+  "cost_at_threshold": 6465,
+  "cost_at_0_5": 8055,
+  "always_no_accuracy": 0.8938,
+  "baseline_v1": "Logistic regression",
+  "cv_std_min": 0.0177,
+  "cv_std_max": 0.025,
+  "fairness": {
+    "Metro": {
+      "test_orders": 634.0,
+      "positives": 67.0,
+      "predicted_risky_share": 0.1104,
+      "recall": 0.4328,
+      "precision": 0.4143
+    },
+    "Tier-2": {
+      "test_orders": 166.0,
+      "positives": 18.0,
+      "predicted_risky_share": 0.1928,
+      "recall": 0.5556,
+      "precision": 0.3125
+    }
+  },
+  "fairness_gaps": {
+    "test_orders": 468.0,
+    "positives": 49.0,
+    "predicted_risky_share": 0.0824,
+    "recall": 0.1227,
+    "precision": 0.1018
+  }
+}
